@@ -1,0 +1,360 @@
+[
+	{
+		"id": "http://zotero.org/users/15363564/items/ZQ7HKL7F",
+		"type": "article-journal",
+		"container-title": "American Sociological Review",
+		"DOI": "10.2307/1519749",
+		"ISSN": "00031224",
+		"issue": "6",
+		"journalAbbreviation": "American Sociological Review",
+		"page": "868-898",
+		"source": "DOI.org (Crossref)",
+		"title": "Social Capital and Finding a Job: Do Contacts Matter?",
+		"title-short": "Social Capital and Finding a Job",
+		"URL": "http://www.jstor.org/stable/1519749?origin=crossref",
+		"volume": "68",
+		"author": [
+			{
+				"family": "Mouw",
+				"given": "Ted"
+			}
+		],
+		"accessed": {
+			"date-parts": [
+				[
+					"2026",
+					11,
+					14
+				]
+			]
+		},
+		"issued": {
+			"date-parts": [
+				[
+					"2003",
+					12
+				]
+			]
+		}
+	},
+	{
+		"id": "http://zotero.org/users/15363564/items/TJPSMLJM",
+		"type": "article-journal",
+		"container-title": "Ethics and Information Technology",
+		"DOI": "10.1007/s10676-010-9227-5",
+		"ISSN": "1388-1957, 1572-8439",
+		"issue": "4",
+		"journalAbbreviation": "Ethics Inf Technol",
+		"language": "en",
+		"license": "http://www.springer.com/tdm",
+		"page": "313-325",
+		"source": "DOI.org (Crossref)",
+		"title": "“But the data is already public”: on the ethics of research in Facebook",
+		"title-short": "“But the data is already public”",
+		"URL": "http://link.springer.com/10.1007/s10676-010-9227-5",
+		"volume": "12",
+		"author": [
+			{
+				"family": "Zimmer",
+				"given": "Michael"
+			}
+		],
+		"accessed": {
+			"date-parts": [
+				[
+					"2026",
+					11,
+					14
+				]
+			]
+		},
+		"issued": {
+			"date-parts": [
+				[
+					"2010",
+					12
+				]
+			]
+		}
+	},
+	{
+		"id": "http://zotero.org/users/15363564/items/23IWFE3Y",
+		"type": "article-journal",
+		"container-title": "Information, Communication & Society",
+		"DOI": "10.1080/1369118X.2012.678878",
+		"ISSN": "1369-118X, 1468-4462",
+		"issue": "5",
+		"journalAbbreviation": "Information, Communication & Society",
+		"language": "en",
+		"page": "662-679",
+		"source": "DOI.org (Crossref)",
+		"title": "Critical questions for big data: Provocations for a cultural, technological, and scholarly phenomenon",
+		"title-short": "CRITICAL QUESTIONS FOR BIG DATA",
+		"URL": "https://www.tandfonline.com/doi/full/10.1080/1369118X.2012.678878",
+		"volume": "15",
+		"author": [
+			{
+				"family": "boyd",
+				"given": "danah"
+			},
+			{
+				"family": "Crawford",
+				"given": "Kate"
+			}
+		],
+		"accessed": {
+			"date-parts": [
+				[
+					"2026",
+					11,
+					14
+				]
+			]
+		},
+		"issued": {
+			"date-parts": [
+				[
+					"2012",
+					6
+				]
+			]
+		}
+	},
+	{
+		"id": "http://zotero.org/users/15363564/items/M63DJ7A8",
+		"type": "article-journal",
+		"container-title": "Social Networks",
+		"DOI": "10.1016/j.socnet.2008.07.002",
+		"ISSN": "03788733",
+		"issue": "4",
+		"journalAbbreviation": "Social Networks",
+		"language": "en",
+		"license": "https://www.elsevier.com/tdm/userlicense/1.0/",
+		"page": "330-342",
+		"source": "DOI.org (Crossref)",
+		"title": "Tastes, ties, and time: A new social network dataset using Facebook.com",
+		"title-short": "Tastes, ties, and time",
+		"URL": "https://linkinghub.elsevier.com/retrieve/pii/S0378873308000385",
+		"volume": "30",
+		"author": [
+			{
+				"family": "Lewis",
+				"given": "Kevin"
+			},
+			{
+				"family": "Kaufman",
+				"given": "Jason"
+			},
+			{
+				"family": "Gonzalez",
+				"given": "Marco"
+			},
+			{
+				"family": "Wimmer",
+				"given": "Andreas"
+			},
+			{
+				"family": "Christakis",
+				"given": "Nicholas"
+			}
+		],
+		"accessed": {
+			"date-parts": [
+				[
+					"2026",
+					11,
+					14
+				]
+			]
+		},
+		"issued": {
+			"date-parts": [
+				[
+					"2008",
+					10
+				]
+			]
+		}
+	},
+	{
+		"id": "http://zotero.org/users/15363564/items/YMJQ8WRM",
+		"type": "article-journal",
+		"abstract": "Abstract\n            \n              Social capital—the strength of an individual’s social network and community—has been identified as a potential determinant of outcomes ranging from education to health\n              1–8\n              . However, efforts to understand what types of social capital matter for these outcomes have been hindered by a lack of social network data. Here, in the first of a pair of papers\n              9\n              , we use data on 21 billion friendships from Facebook to study social capital. We measure and analyse three types of social capital by ZIP (postal) code in the United States: (1) connectedness between different types of people, such as those with low versus high socioeconomic status (SES); (2) social cohesion, such as the extent of cliques in friendship networks; and (3) civic engagement, such as rates of volunteering. These measures vary substantially across areas, but are not highly correlated with each other. We demonstrate the importance of distinguishing these forms of social capital by analysing their associations with economic mobility across areas. The share of high-SES friends among individuals with low SES—which we term economic connectedness—is among the strongest predictors of upward income mobility identified to date\n              10,11\n              . Other social capital measures are not strongly associated with economic mobility. If children with low-SES parents were to grow up in counties with economic connectedness comparable to that of the average child with high-SES parents, their incomes in adulthood would increase by 20% on average. Differences in economic connectedness can explain well-known relationships between upward income mobility and racial segregation, poverty rates, and inequality\n              12–14\n              . To support further research and policy interventions, we publicly release privacy-protected statistics on social capital by ZIP code at\n              https://www.socialcapital.org\n              .",
+		"container-title": "Nature",
+		"DOI": "10.1038/s41586-022-04996-4",
+		"ISSN": "0028-0836, 1476-4687",
+		"issue": "7921",
+		"journalAbbreviation": "Nature",
+		"language": "en",
+		"page": "108-121",
+		"source": "DOI.org (Crossref)",
+		"title": "Social capital I: measurement and associations with economic mobility",
+		"title-short": "Social capital I",
+		"URL": "https://www.nature.com/articles/s41586-022-04996-4",
+		"volume": "608",
+		"author": [
+			{
+				"family": "Chetty",
+				"given": "Raj"
+			},
+			{
+				"family": "Jackson",
+				"given": "Matthew O."
+			},
+			{
+				"family": "Kuchler",
+				"given": "Theresa"
+			},
+			{
+				"family": "Stroebel",
+				"given": "Johannes"
+			},
+			{
+				"family": "Hendren",
+				"given": "Nathaniel"
+			},
+			{
+				"family": "Fluegge",
+				"given": "Robert B."
+			},
+			{
+				"family": "Gong",
+				"given": "Sara"
+			},
+			{
+				"family": "Gonzalez",
+				"given": "Federico"
+			},
+			{
+				"family": "Grondin",
+				"given": "Armelle"
+			},
+			{
+				"family": "Jacob",
+				"given": "Matthew"
+			},
+			{
+				"family": "Johnston",
+				"given": "Drew"
+			},
+			{
+				"family": "Koenen",
+				"given": "Martin"
+			},
+			{
+				"family": "Laguna-Muggenburg",
+				"given": "Eduardo"
+			},
+			{
+				"family": "Mudekereza",
+				"given": "Florian"
+			},
+			{
+				"family": "Rutter",
+				"given": "Tom"
+			},
+			{
+				"family": "Thor",
+				"given": "Nicolaj"
+			},
+			{
+				"family": "Townsend",
+				"given": "Wilbur"
+			},
+			{
+				"family": "Zhang",
+				"given": "Ruby"
+			},
+			{
+				"family": "Bailey",
+				"given": "Mike"
+			},
+			{
+				"family": "Barberá",
+				"given": "Pablo"
+			},
+			{
+				"family": "Bhole",
+				"given": "Monica"
+			},
+			{
+				"family": "Wernerfelt",
+				"given": "Nils"
+			}
+		],
+		"accessed": {
+			"date-parts": [
+				[
+					"2026",
+					11,
+					14
+				]
+			]
+		},
+		"issued": {
+			"date-parts": [
+				[
+					"2022",
+					8,
+					4
+				]
+			]
+		}
+	},
+	{
+		"id": "http://zotero.org/users/15363564/items/J9BPGSPF",
+		"type": "article-journal",
+		"abstract": "The authors analyzed data from multiple large-scale randomized experiments on LinkedIn’s People You May Know algorithm, which recommends new connections to LinkedIn members, to test the extent to which weak ties increased job mobility in the world’s largest professional social network. The experiments randomly varied the prevalence of weak ties in the networks of over 20 million people over a 5-year period, during which 2 billion new ties and 600,000 new jobs were created. The results provided experimental causal evidence supporting the strength of weak ties and suggested three revisions to the theory. First, the strength of weak ties was nonlinear. Statistical analysis found an inverted U-shaped relationship between tie strength and job transmission such that weaker ties increased job transmission but only to a point, after which there were diminishing marginal returns to tie weakness. Second, weak ties measured by interaction intensity and the number of mutual connections displayed varying effects. Moderately weak ties (measured by mutual connections) and the weakest ties (measured by interaction intensity) created the most job mobility. Third, the strength of weak ties varied by industry. Whereas weak ties increased job mobility in more digital industries, strong ties increased job mobility in less digital industries.\n          , \n            The influence of weak associations\n            \n              The strength of weak ties is an influential social-scientific theory that stresses the importance of weak associations (e.g., acquaintance versus close friendship) in influencing the transmission of information through social networks. However, causal tests of this paradoxical theory have proved difficult. Rajkumar\n              et al\n              . address the question using multiple large-scale, randomized experiments conducted on LinkedIn’s “People You May Know” algorithm, which recommends connections to users (see the Perspective by Wang and Uzzi). The experiments showed that weak ties increase job transmissions, but only to a point, after which there are diminishing marginal returns to tie weakness. The authors show that the weakest ties had the greatest impact on job mobility, whereas the strongest ties had the least. Together, these results help to resolve the apparent “paradox of weak ties” and provide evidence of the strength of weak ties theory. —AMS\n            \n          , \n            Experiments with LinkedIn data show that the weakest ties between individuals have the greatest impact on job mobility.",
+		"container-title": "Science",
+		"DOI": "10.1126/science.abl4476",
+		"ISSN": "0036-8075, 1095-9203",
+		"issue": "6612",
+		"journalAbbreviation": "Science",
+		"language": "en",
+		"page": "1304-1310",
+		"source": "DOI.org (Crossref)",
+		"title": "A causal test of the strength of weak ties",
+		"URL": "https://www.science.org/doi/10.1126/science.abl4476",
+		"volume": "377",
+		"author": [
+			{
+				"family": "Rajkumar",
+				"given": "Karthik"
+			},
+			{
+				"family": "Saint-Jacques",
+				"given": "Guillaume"
+			},
+			{
+				"family": "Bojinov",
+				"given": "Iavor"
+			},
+			{
+				"family": "Brynjolfsson",
+				"given": "Erik"
+			},
+			{
+				"family": "Aral",
+				"given": "Sinan"
+			}
+		],
+		"accessed": {
+			"date-parts": [
+				[
+					"2026",
+					11,
+					14
+				]
+			]
+		},
+		"issued": {
+			"date-parts": [
+				[
+					"2022",
+					9,
+					16
+				]
+			]
+		}
+	}
+]

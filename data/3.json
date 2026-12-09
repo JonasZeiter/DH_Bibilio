@@ -1,0 +1,285 @@
+[
+	{
+		"id": "http://zotero.org/users/15363564/items/968MHI8U",
+		"type": "article-journal",
+		"container-title": "American Journal of Sociology",
+		"DOI": "10.1086/230190",
+		"ISSN": "0002-9602, 1537-5390",
+		"issue": "6",
+		"journalAbbreviation": "American Journal of Sociology",
+		"language": "en",
+		"page": "1259-1319",
+		"source": "DOI.org (Crossref)",
+		"title": "Robust Action and the Rise of the Medici, 1400-1434",
+		"URL": "https://www.journals.uchicago.edu/doi/10.1086/230190",
+		"volume": "98",
+		"author": [
+			{
+				"family": "Padgett",
+				"given": "John F."
+			},
+			{
+				"family": "Ansell",
+				"given": "Christopher K."
+			}
+		],
+		"accessed": {
+			"date-parts": [
+				[
+					"2026",
+					11,
+					14
+				]
+			]
+		},
+		"issued": {
+			"date-parts": [
+				[
+					"1993",
+					5
+				]
+			]
+		}
+	},
+	{
+		"id": "http://zotero.org/users/15363564/items/JYWU44RU",
+		"type": "book",
+		"abstract": "We live in a networked world. Online social networking platforms and the World Wide Web have changed how society thinks about connectivity. Because of the technological nature of such networks, their study has predominantly taken place within the domains of computer science and related scientific fields. But arts and humanities scholars are increasingly using the same kinds of visual and quantitative analysis to shed light on aspects of culture and society hitherto concealed. This Element contends that networks are a category of study that cuts across traditional academic barriers, uniting diverse disciplines through a shared understanding of complexity in our world. Moreover, we are at a moment in time when it is crucial that arts and humanities scholars join the critique of how large-scale network data and advanced network analysis are being harnessed for the purposes of power, surveillance, and commercial gain. This title is also available as Open Access on Cambridge Core.",
+		"DOI": "10.1017/9781108866804",
+		"edition": "1",
+		"ISBN": "978-1-108-86680-4",
+		"license": "https://www.cambridge.org/core/terms",
+		"publisher": "Cambridge University Press",
+		"source": "DOI.org (Crossref)",
+		"title": "The Network Turn: Changing Perspectives in the Humanities",
+		"title-short": "The Network Turn",
+		"URL": "https://www.cambridge.org/core/product/identifier/9781108866804/type/element",
+		"author": [
+			{
+				"family": "Ahnert",
+				"given": "Ruth"
+			},
+			{
+				"family": "Ahnert",
+				"given": "Sebastian E."
+			},
+			{
+				"family": "Coleman",
+				"given": "Catherine Nicole"
+			},
+			{
+				"family": "Weingart",
+				"given": "Scott B."
+			}
+		],
+		"accessed": {
+			"date-parts": [
+				[
+					"2026",
+					11,
+					14
+				]
+			]
+		},
+		"issued": {
+			"date-parts": [
+				[
+					"2020",
+					12,
+					31
+				]
+			]
+		}
+	},
+	{
+		"id": "http://zotero.org/users/15363564/items/98JYE52Q",
+		"type": "article-journal",
+		"container-title": "Journal of Digital Humanities",
+		"issue": "1",
+		"title": "Demystifying Networks, Parts I & II",
+		"URL": "http://journalofdigitalhumanities.org/1-1/demystifying-networks-by-scott-weingart/",
+		"volume": "1",
+		"author": [
+			{
+				"family": "Weingart",
+				"given": "Scott B."
+			}
+		],
+		"issued": {
+			"date-parts": [
+				[
+					"2011"
+				]
+			]
+		}
+	},
+	{
+		"id": "http://zotero.org/users/15363564/items/C6CVHH6S",
+		"type": "article-journal",
+		"abstract": "The article presents a critical overview of past and present research in the domain of networks in history, based both on methodological and theoretical perspectives. The author argues that concepts and methods of social network analysis should be taken seriously by historians who can be described as much too often relying on a purely metaphorical use of the term network. The very fact that the use of networks terminology seems to be popular and fashionable at the moment should not hinder more serious approaches within the historical sciences.",
+		"container-title": "Österreichische Zeitschrift für Geschichtswissenschaften",
+		"DOI": "10.25365/OEZG-2012-23-1-2",
+		"issue": "1",
+		"language": "de",
+		"page": "16–41",
+		"publisher": "Österreichische Zeitschrift für Geschichtswissenschaften",
+		"source": "DOI.org (Datacite)",
+		"title": "Formale Methoden der Netzwerkanalyse in den Geschichtswissenschaften: Warum und Wie?",
+		"title-short": "Formale Methoden der Netzwerkanalyse in den Geschichtswissenschaften",
+		"URL": "https://journals.univie.ac.at/index.php/oezg/article/view/3773",
+		"volume": "23",
+		"author": [
+			{
+				"family": "Lemercier",
+				"given": "Claire"
+			}
+		],
+		"accessed": {
+			"date-parts": [
+				[
+					"2026",
+					11,
+					23
+				]
+			]
+		},
+		"issued": {
+			"date-parts": [
+				[
+					"2012",
+					4,
+					1
+				]
+			]
+		}
+	},
+	{
+		"id": "http://zotero.org/users/15363564/items/FBQNXUUF",
+		"type": "article-journal",
+		"abstract": "Literary historians are increasingly recognizing the ways in which quantitative approaches can transform the way we interact with the archives. This essay uses mathematical and computational techniques developed by network scientists to reconstruct and analyze the social and textual organization of the underground community of Protestants living in England during the reign of Mary I, using an important body of original letters now held in the British Library and Emmanuel College Library, Cambridge, as well as early printed correspondence. These measures and algorithms reveal certain expected trends, such as the fact that many of the Marian martyrs featuring in John Foxe’s famous “Book of Martyrs” were central to the organization of this network by every measure. But they also reveal the surprising importance of letter couriers and financial supporters to the survival of this community during a time of intense persecution.",
+		"container-title": "ELH",
+		"DOI": "10.1353/elh.2015.0000",
+		"ISSN": "1080-6547",
+		"issue": "1",
+		"journalAbbreviation": "elh",
+		"language": "en",
+		"page": "1-33",
+		"source": "DOI.org (Crossref)",
+		"title": "Protestant Letter Networks in the Reign of Mary I: A Quantitative Approach",
+		"title-short": "Protestant Letter Networks in the Reign of Mary I",
+		"URL": "https://muse.jhu.edu/article/576384",
+		"volume": "82",
+		"author": [
+			{
+				"family": "Ahnert",
+				"given": "Ruth"
+			},
+			{
+				"family": "Ahnert",
+				"given": "Sebastian E."
+			}
+		],
+		"accessed": {
+			"date-parts": [
+				[
+					"2026",
+					11,
+					23
+				]
+			]
+		},
+		"issued": {
+			"date-parts": [
+				[
+					"2015",
+					3
+				]
+			]
+		}
+	},
+	{
+		"id": "http://zotero.org/users/15363564/items/LPFN3KKW",
+		"type": "article-journal",
+		"container-title": "History Workshop Journal",
+		"DOI": "10.1093/hwj/dby033",
+		"ISSN": "1363-3554, 1477-4569",
+		"language": "en",
+		"license": "https://academic.oup.com/journals/pages/open_access/funder_policies/chorus/standard_publication_model",
+		"page": "27-51",
+		"source": "DOI.org (Crossref)",
+		"title": "Metadata, Surveillance and the Tudor State",
+		"URL": "https://academic.oup.com/hwj/article/doi/10.1093/hwj/dby033/5299617",
+		"volume": "87",
+		"author": [
+			{
+				"family": "Ahnert",
+				"given": "Ruth"
+			},
+			{
+				"family": "Ahnert",
+				"given": "Sebastian E"
+			}
+		],
+		"accessed": {
+			"date-parts": [
+				[
+					"2026",
+					11,
+					23
+				]
+			]
+		},
+		"issued": {
+			"date-parts": [
+				[
+					"2019",
+					4,
+					1
+				]
+			]
+		}
+	},
+	{
+		"id": "http://zotero.org/users/15363564/items/HZT9873F",
+		"type": "article-journal",
+		"container-title": "New Left Review",
+		"title": "Network Theory, Plot Analysis",
+		"URL": "https://newleftreview.net/issues/ii68/articles/franco-moretti-network-theory-plot-analysis",
+		"volume": "68",
+		"author": [
+			{
+				"family": "Moretti",
+				"given": "Franco"
+			}
+		],
+		"issued": {
+			"date-parts": [
+				[
+					"2011"
+				]
+			]
+		}
+	},
+	{
+		"id": "http://zotero.org/users/15363564/items/3J44ICZG",
+		"type": "article-journal",
+		"container-title": "Digital Humanities Quarterly",
+		"issue": "1",
+		"title": "Humanities Approaches to Graphical Display",
+		"URL": "http://www.digitalhumanities.org/dhq/vol/5/1/000091/000091.html",
+		"volume": "5",
+		"author": [
+			{
+				"family": "Drucker",
+				"given": "Johanna"
+			}
+		],
+		"issued": {
+			"date-parts": [
+				[
+					"2011"
+				]
+			]
+		}
+	}
+]

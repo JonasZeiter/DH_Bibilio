@@ -1,0 +1,187 @@
+[
+	{
+		"id": "http://zotero.org/users/15363564/items/VNUZBE8E",
+		"type": "article-journal",
+		"container-title": "Social Networks",
+		"DOI": "10.1016/0378-8733(78)90021-7",
+		"ISSN": "03788733",
+		"issue": "3",
+		"journalAbbreviation": "Social Networks",
+		"language": "en",
+		"license": "https://www.elsevier.com/tdm/userlicense/1.0/",
+		"page": "215-239",
+		"source": "DOI.org (Crossref)",
+		"title": "Centrality in social networks: Conceptual clarification",
+		"URL": "https://linkinghub.elsevier.com/retrieve/pii/0378873378900217",
+		"volume": "1",
+		"author": [
+			{
+				"family": "Freeman",
+				"given": "Linton C."
+			}
+		],
+		"accessed": {
+			"date-parts": [
+				[
+					"2026",
+					11,
+					14
+				]
+			]
+		},
+		"issued": {
+			"date-parts": [
+				[
+					"1978",
+					1
+				]
+			]
+		}
+	},
+	{
+		"id": "http://zotero.org/users/15363564/items/RY7M49QH",
+		"type": "article-journal",
+		"container-title": "Social Networks",
+		"DOI": "10.1016/j.socnet.2009.02.004",
+		"ISSN": "03788733",
+		"issue": "1",
+		"journalAbbreviation": "Social Networks",
+		"language": "en",
+		"license": "https://www.elsevier.com/tdm/userlicense/1.0/",
+		"page": "44-60",
+		"source": "DOI.org (Crossref)",
+		"title": "Introduction to stochastic actor-based models for network dynamics",
+		"URL": "https://linkinghub.elsevier.com/retrieve/pii/S0378873309000069",
+		"volume": "32",
+		"author": [
+			{
+				"family": "Snijders",
+				"given": "Tom A.B."
+			},
+			{
+				"family": "Van De Bunt",
+				"given": "Gerhard G."
+			},
+			{
+				"family": "Steglich",
+				"given": "Christian E.G."
+			}
+		],
+		"accessed": {
+			"date-parts": [
+				[
+					"2026",
+					11,
+					14
+				]
+			]
+		},
+		"issued": {
+			"date-parts": [
+				[
+					"2010",
+					1
+				]
+			]
+		}
+	},
+	{
+		"id": "http://zotero.org/users/15363564/items/ZF45AZJ3",
+		"type": "article-journal",
+		"abstract": "We propose a simple method to extract the community structure of large networks. Our\nmethod is a heuristic method that is based on modularity optimization. It is shown to\noutperform all other known community detection methods in terms of computation time.\nMoreover, the quality of the communities detected is very good, as measured by the\nso-called modularity. This is shown first by identifying language communities in a Belgian\nmobile phone network of 2 million customers and by analysing a web graph of 118 million\nnodes and more than one billion links. The accuracy of our algorithm is also verified on ad\nhoc modular networks.",
+		"container-title": "Journal of Statistical Mechanics: Theory and Experiment",
+		"DOI": "10.1088/1742-5468/2008/10/P10008",
+		"ISSN": "1742-5468",
+		"issue": "10",
+		"journalAbbreviation": "J. Stat. Mech.",
+		"page": "P10008",
+		"source": "DOI.org (Crossref)",
+		"title": "Fast unfolding of communities in large networks",
+		"URL": "https://iopscience.iop.org/article/10.1088/1742-5468/2008/10/P10008",
+		"volume": "2008",
+		"author": [
+			{
+				"family": "Blondel",
+				"given": "Vincent D"
+			},
+			{
+				"family": "Guillaume",
+				"given": "Jean-Loup"
+			},
+			{
+				"family": "Lambiotte",
+				"given": "Renaud"
+			},
+			{
+				"family": "Lefebvre",
+				"given": "Etienne"
+			}
+		],
+		"accessed": {
+			"date-parts": [
+				[
+					"2026",
+					11,
+					14
+				]
+			]
+		},
+		"issued": {
+			"date-parts": [
+				[
+					"2008",
+					10,
+					1
+				]
+			]
+		}
+	},
+	{
+		"id": "http://zotero.org/users/15363564/items/5NUR4X4A",
+		"type": "article-journal",
+		"abstract": "Gephi is an open source software for graph and network analysis. It uses a 3D render engine to display large networks in real-time and to speed up the exploration. A flexible and multi-task architecture brings new possibilities to work with complex data sets and produce valuable visual results.  We present several key features of Gephi in the context of interactive exploration and interpretation of networks. It provides easy and broad access to network data and allows for spatializing, filtering, navigating, manipulating and clustering. Finally, by presenting dynamic features of Gephi, we highlight key aspects of dynamic network visualization.",
+		"container-title": "Proceedings of the International AAAI Conference on Web and Social Media",
+		"DOI": "10.1609/icwsm.v3i1.13937",
+		"ISSN": "2334-0770, 2162-3449",
+		"issue": "1",
+		"journalAbbreviation": "ICWSM",
+		"page": "361-362",
+		"source": "DOI.org (Crossref)",
+		"title": "Gephi: An Open Source Software for Exploring and Manipulating Networks",
+		"title-short": "Gephi",
+		"URL": "https://ojs.aaai.org/index.php/ICWSM/article/view/13937",
+		"volume": "3",
+		"author": [
+			{
+				"family": "Bastian",
+				"given": "Mathieu"
+			},
+			{
+				"family": "Heymann",
+				"given": "Sebastien"
+			},
+			{
+				"family": "Jacomy",
+				"given": "Mathieu"
+			}
+		],
+		"accessed": {
+			"date-parts": [
+				[
+					"2026",
+					11,
+					14
+				]
+			]
+		},
+		"issued": {
+			"date-parts": [
+				[
+					"2009",
+					3,
+					19
+				]
+			]
+		}
+	}
+]

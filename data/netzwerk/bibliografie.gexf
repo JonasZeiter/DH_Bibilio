@@ -1,0 +1,82 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gexf xmlns="http://www.gexf.net/1.2draft" version="1.2">
+<graph defaultedgetype="directed">
+<attributes class="node"><attribute id="block" title="Block" type="string"/><attribute id="jahr" title="Jahr" type="integer"/></attributes>
+<nodes>
+<node id="10.1086/225469" label="Granovetter 1973"><attvalues><attvalue for="block" value="1 Soziologische Grundbegriffe"/><attvalue for="jahr" value="1973"/></attvalues></node>
+<node id="10.1086/228943" label="Coleman 1988"><attvalues><attvalue for="block" value="1 Soziologische Grundbegriffe"/><attvalue for="jahr" value="1988"/></attvalues></node>
+<node id="10.1146/annurev.soc.27.1.415" label="McPherson et al. 2001"><attvalues><attvalue for="block" value="1 Soziologische Grundbegriffe"/><attvalue for="jahr" value="2001"/></attvalues></node>
+<node id="10.1086/421787" label="Burt 2004"><attvalues><attvalue for="block" value="1 Soziologische Grundbegriffe"/><attvalue for="jahr" value="2004"/></attvalues></node>
+<node id="10.1177/0735275113501998" label="Erikson 2013"><attvalues><attvalue for="block" value="1 Soziologische Grundbegriffe"/><attvalue for="jahr" value="2013"/></attvalues></node>
+<node id="10.1016/0378-8733(78)90021-7" label="Freeman 1978"><attvalues><attvalue for="block" value="2 Vom Begriff zum Werkzeug"/><attvalue for="jahr" value="1978"/></attvalues></node>
+<node id="10.1016/j.socnet.2009.02.004" label="Snijders et al. 2010"><attvalues><attvalue for="block" value="2 Vom Begriff zum Werkzeug"/><attvalue for="jahr" value="2010"/></attvalues></node>
+<node id="10.1088/1742-5468/2008/10/p10008" label="Blondel et al. 2008"><attvalues><attvalue for="block" value="2 Vom Begriff zum Werkzeug"/><attvalue for="jahr" value="2008"/></attvalues></node>
+<node id="10.1609/icwsm.v3i1.13937" label="Bastian et al. 2009"><attvalues><attvalue for="block" value="2 Vom Begriff zum Werkzeug"/><attvalue for="jahr" value="2009"/></attvalues></node>
+<node id="10.1086/230190" label="Padgett &amp; Ansell 1993"><attvalues><attvalue for="block" value="3 Übertragung in die Geisteswissenschaften"/><attvalue for="jahr" value="1993"/></attvalues></node>
+<node id="10.1017/9781108866804" label="Ahnert et al. 2020"><attvalues><attvalue for="block" value="3 Übertragung in die Geisteswissenschaften"/><attvalue for="jahr" value="2020"/></attvalues></node>
+<node id="demystifyingnetworkspartsiii" label="Weingart 2011"><attvalues><attvalue for="block" value="3 Übertragung in die Geisteswissenschaften"/><attvalue for="jahr" value="2011"/></attvalues></node>
+<node id="10.25365/oezg-2012-23-1-2" label="Lemercier 2012"><attvalues><attvalue for="block" value="3 Übertragung in die Geisteswissenschaften"/><attvalue for="jahr" value="2012"/></attvalues></node>
+<node id="10.1353/elh.2015.0000" label="Ahnert &amp; Ahnert 2015"><attvalues><attvalue for="block" value="3 Übertragung in die Geisteswissenschaften"/><attvalue for="jahr" value="2015"/></attvalues></node>
+<node id="10.1093/hwj/dby033" label="Ahnert &amp; Ahnert 2019"><attvalues><attvalue for="block" value="3 Übertragung in die Geisteswissenschaften"/><attvalue for="jahr" value="2019"/></attvalues></node>
+<node id="networktheoryplotanalysis" label="Moretti 2011"><attvalues><attvalue for="block" value="3 Übertragung in die Geisteswissenschaften"/><attvalue for="jahr" value="2011"/></attvalues></node>
+<node id="humanitiesapproachestographicaldisplay" label="Drucker 2011"><attvalues><attvalue for="block" value="3 Übertragung in die Geisteswissenschaften"/><attvalue for="jahr" value="2011"/></attvalues></node>
+<node id="10.2307/1519749" label="Mouw 2003"><attvalues><attvalue for="block" value="4 Zurück in die Soziologie"/><attvalue for="jahr" value="2003"/></attvalues></node>
+<node id="10.1007/s10676-010-9227-5" label="Zimmer 2010"><attvalues><attvalue for="block" value="4 Zurück in die Soziologie"/><attvalue for="jahr" value="2010"/></attvalues></node>
+<node id="10.1080/1369118x.2012.678878" label="boyd &amp; Crawford 2012"><attvalues><attvalue for="block" value="4 Zurück in die Soziologie"/><attvalue for="jahr" value="2012"/></attvalues></node>
+<node id="10.1016/j.socnet.2008.07.002" label="Lewis et al. 2008"><attvalues><attvalue for="block" value="4 Zurück in die Soziologie"/><attvalue for="jahr" value="2008"/></attvalues></node>
+<node id="10.1038/s41586-022-04996-4" label="Chetty et al. 2022"><attvalues><attvalue for="block" value="4 Zurück in die Soziologie"/><attvalue for="jahr" value="2022"/></attvalues></node>
+<node id="10.1126/science.abl4476" label="Rajkumar et al. 2022"><attvalues><attvalue for="block" value="4 Zurück in die Soziologie"/><attvalue for="jahr" value="2022"/></attvalues></node>
+</nodes><edges>
+<edge id="0" source="10.1086/225469" target="10.1086/421787"/>
+<edge id="1" source="10.1086/225469" target="10.2307/1519749"/>
+<edge id="2" source="10.1086/225469" target="10.1353/elh.2015.0000"/>
+<edge id="3" source="10.1086/228943" target="10.1086/421787"/>
+<edge id="4" source="10.1086/228943" target="10.1038/s41586-022-04996-4"/>
+<edge id="5" source="10.1086/228943" target="10.1086/225469"/>
+<edge id="6" source="10.1146/annurev.soc.27.1.415" target="10.1086/421787"/>
+<edge id="7" source="10.1146/annurev.soc.27.1.415" target="10.1016/j.socnet.2009.02.004"/>
+<edge id="8" source="10.1146/annurev.soc.27.1.415" target="10.2307/1519749"/>
+<edge id="9" source="10.1086/421787" target="10.1016/0378-8733(78)90021-7"/>
+<edge id="10" source="10.1086/421787" target="10.1086/230190"/>
+<edge id="11" source="10.1086/421787" target="10.1093/hwj/dby033"/>
+<edge id="12" source="10.1177/0735275113501998" target="networktheoryplotanalysis"/>
+<edge id="13" source="10.1177/0735275113501998" target="humanitiesapproachestographicaldisplay"/>
+<edge id="14" source="10.1177/0735275113501998" target="10.1017/9781108866804"/>
+<edge id="15" source="10.1016/0378-8733(78)90021-7" target="10.1609/icwsm.v3i1.13937"/>
+<edge id="16" source="10.1016/0378-8733(78)90021-7" target="10.1353/elh.2015.0000"/>
+<edge id="17" source="10.1016/0378-8733(78)90021-7" target="networktheoryplotanalysis"/>
+<edge id="18" source="10.1016/0378-8733(78)90021-7" target="demystifyingnetworkspartsiii"/>
+<edge id="19" source="10.1088/1742-5468/2008/10/p10008" target="10.1609/icwsm.v3i1.13937"/>
+<edge id="20" source="10.1088/1742-5468/2008/10/p10008" target="humanitiesapproachestographicaldisplay"/>
+<edge id="21" source="10.1016/j.socnet.2009.02.004" target="10.2307/1519749"/>
+<edge id="22" source="10.1016/j.socnet.2009.02.004" target="10.1126/science.abl4476"/>
+<edge id="23" source="10.1609/icwsm.v3i1.13937" target="demystifyingnetworkspartsiii"/>
+<edge id="24" source="10.1609/icwsm.v3i1.13937" target="humanitiesapproachestographicaldisplay"/>
+<edge id="25" source="10.1086/230190" target="10.1353/elh.2015.0000"/>
+<edge id="26" source="10.1086/230190" target="demystifyingnetworkspartsiii"/>
+<edge id="27" source="networktheoryplotanalysis" target="humanitiesapproachestographicaldisplay"/>
+<edge id="28" source="networktheoryplotanalysis" target="demystifyingnetworkspartsiii"/>
+<edge id="29" source="demystifyingnetworkspartsiii" target="10.1017/9781108866804"/>
+<edge id="30" source="demystifyingnetworkspartsiii" target="10.1353/elh.2015.0000"/>
+<edge id="31" source="humanitiesapproachestographicaldisplay" target="10.1080/1369118x.2012.678878"/>
+<edge id="32" source="10.1353/elh.2015.0000" target="10.1017/9781108866804"/>
+<edge id="33" source="10.1353/elh.2015.0000" target="demystifyingnetworkspartsiii"/>
+<edge id="34" source="10.1353/elh.2015.0000" target="10.1093/hwj/dby033"/>
+<edge id="35" source="10.1017/9781108866804" target="10.1093/hwj/dby033"/>
+<edge id="36" source="10.1017/9781108866804" target="10.1016/j.socnet.2008.07.002"/>
+<edge id="37" source="10.1017/9781108866804" target="10.1038/s41586-022-04996-4"/>
+<edge id="38" source="10.2307/1519749" target="10.1126/science.abl4476"/>
+<edge id="39" source="10.1016/j.socnet.2008.07.002" target="10.1007/s10676-010-9227-5"/>
+<edge id="40" source="10.1016/j.socnet.2008.07.002" target="10.1080/1369118x.2012.678878"/>
+<edge id="41" source="10.1007/s10676-010-9227-5" target="10.1080/1369118x.2012.678878"/>
+<edge id="42" source="10.1080/1369118x.2012.678878" target="10.1038/s41586-022-04996-4"/>
+<edge id="43" source="10.1080/1369118x.2012.678878" target="10.1126/science.abl4476"/>
+<edge id="44" source="10.1038/s41586-022-04996-4" target="10.1080/1369118x.2012.678878"/>
+<edge id="45" source="10.1126/science.abl4476" target="10.1007/s10676-010-9227-5"/>
+<edge id="46" source="10.25365/oezg-2012-23-1-2" target="10.1353/elh.2015.0000"/>
+<edge id="47" source="10.25365/oezg-2012-23-1-2" target="demystifyingnetworkspartsiii"/>
+<edge id="48" source="10.1093/hwj/dby033" target="10.1007/s10676-010-9227-5"/>
+<edge id="49" source="10.1093/hwj/dby033" target="10.1016/j.socnet.2008.07.002"/>
+</edges>
+</graph>
+</gexf>

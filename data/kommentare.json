@@ -1,0 +1,363 @@
+{
+ "10.1086/225469": {
+  "typ": "theorie",
+  "session": 8,
+  "kommentar": "Für Granovetter beruht die Stärke einer Beziehung auf der Kombination aus gemeinsam verbrachter Zeit, emotionaler Intensität, Vertrautheit und gegenseitigen Diensten (S. 1361). Je stärker die Beziehung zwischen zwei Personen ist, desto eher überschneiden sich ihre Freundeskreise (S. 1362). Starke Beziehungen dienen deshalb kaum als Brücken zwischen Gruppen (S. 1364). Schwache Beziehungen können hingegen unterschiedliche soziale Kreise miteinander verbinden und dadurch den Zugang zu neuen Informationen ermöglichen (S. 1364–1366). Gestützt hat er dieses Argument mit einer Befragung von Stellenwechslern in einem Vorort von Boston. Von denjenigen, die über persönliche Kontakte eine neue Stelle fanden, sahen nur 16,7 Prozent ihre Kontaktperson oft, die übrigen gelegentlich oder selten (S. 1371). Obwohl Granovetter die Stärke einer Beziehung über vier Dimensionen definiert, misst er sie lediglich über die Kontakthäufigkeit. Er reduziert eine Beziehung damit auf ein einziges Merkmal. Das passiert auch in den Digital Humanities, etwa wenn Moretti einen Wortwechsel oder Ahnert und Ahnert einen Brief als Kante erfassen. Für seine Thesen zum sozialen Zusammenhalt ganzer Quartiere räumt Granovetter zudem ein, dass ihm die entsprechenden Netzwerkdaten fehlen (S. 1375).",
+  "verbindungen": [
+   {
+    "ziel": "10.1086/421787",
+    "text": "Burt macht aus der verbindenden Beziehung eine Position im Netzwerk, die sich messen lässt."
+   },
+   {
+    "ziel": "10.2307/1519749",
+    "text": "Mouw fragt, ob schwache Beziehungen wirklich etwas bewirken."
+   },
+   {
+    "ziel": "10.1353/elh.2015.0000",
+    "text": "Ahnert und Ahnert stellen dieselbe Frage, wer getrennte Gruppen verbindet, an Briefen des 16. Jahrhunderts."
+   }
+  ]
+ },
+ "10.1086/228943": {
+  "typ": "theorie",
+  "session": 8,
+  "kommentar": "Coleman interessiert sich im Gegensatz zu Granovetter für geschlossene Netzwerke. Er versteht soziale Beziehungen als Ressource, die er als Sozialkapital bezeichnet (S. 95). Sind die Beteiligten eines Netzwerks untereinander verbunden, können Normen leichter etabliert und gemeinsam durchgesetzt werden (S. 105–106). Dies veranschaulicht Coleman am Beispiel der intergenerationalen Geschlossenheit: Kennen die Eltern auch die Eltern der Freunde ihrer Kinder, können sie sich über deren Verhalten austauschen und gemeinsame Normen durchsetzen (S. 106–107). Interessant ist aus Sicht der Digital Humanities, dass Coleman die Netzwerke selbst nicht erfasst. Als Indikator für die Geschlossenheit verwendet er die Anzahl umzugsbedingter Schulwechsel und zeigt, dass Kinder aus häufig umgezogenen Familien die Schule öfter abbrechen (S. 113). Inwiefern dieser Indikator die tatsächlichen Beziehungen zwischen den Eltern abbildet, bleibt jedoch offen.",
+  "verbindungen": [
+   {
+    "ziel": "10.1086/421787",
+    "text": "Burt vertritt die Gegenposition: Der Vorteil entsteht dort, wo Verbindungen fehlen."
+   },
+   {
+    "ziel": "10.1038/s41586-022-04996-4",
+    "text": "Chetty et al. messen Sozialkapital mit Plattformdaten und trennen Dichte von Verbindungen über Statusgrenzen."
+   },
+   {
+    "ziel": "10.1086/225469",
+    "text": "Granovetter steht vor demselben Problem: Auch ihm fehlen für seine Thesen über Gemeinschaften die Netzwerkdaten."
+   }
+  ]
+ },
+ "10.1146/annurev.soc.27.1.415": {
+  "typ": "theorie",
+  "session": 8,
+  "kommentar": "Im Zentrum des Literaturüberblicks von McPherson et al. steht das Prinzip der Homophilie: «Similarity breeds connection» (S. 415). Menschen gehen häufiger Beziehungen mit Personen ein, die ihnen ähnlich sind. Am stärksten zeigt sich dies bei der ethnischen Zugehörigkeit, gefolgt von Alter, Religion, Bildung, Beruf und Geschlecht (S. 415). Die Autoren unterscheiden zwischen der Ähnlichkeit, die sich bereits aus der Zusammensetzung der möglichen Kontakte ergibt (baseline homophily), und jener, die darüber hinausgeht (inbreeding homophily) (S. 419). Obwohl sich Ähnlichkeit messen lässt, bleibt meist unsichtbar, wie sie entstanden ist. Erst mithilfe von Längsschnittstudien konnte herausgefunden werden, dass Ähnlichkeit unter Freunden meist bereits durch die Auswahl entsteht und weniger durch späteren gegenseitigen Einfluss (S. 428–429).",
+  "verbindungen": [
+   {
+    "ziel": "10.1086/421787",
+    "text": "Burt baut darauf auf: Weil Gruppen in sich ähnlich sind, sehen Makler zwischen ihnen mehr (S. 349)."
+   },
+   {
+    "ziel": "10.1016/j.socnet.2009.02.004",
+    "text": "Snijders et al. entwickeln Modelle, die Auswahl und Einfluss trennen."
+   },
+   {
+    "ziel": "10.2307/1519749",
+    "text": "Mouw wendet das Argument gegen Granovetter."
+   }
+  ]
+ },
+ "10.1086/421787": {
+  "typ": "empirie",
+  "session": 8,
+  "kommentar": "Burt (2004) betont, wie wichtig Verbindungen zwischen verschiedenen Gruppen sind. Da sich Personen innerhalb einer Gruppe in ihren Meinungen und Verhaltensweisen stärker ähneln als Personen aus unterschiedlichen Gruppen, haben Personen mit gruppenübergreifenden Kontakten Zugang zu vielfältigeren Informationen. Die Lücken zwischen den Gruppen bezeichnet Burt als strukturelle Löcher (S. 349–354). In seiner Untersuchung zeigt er, dass Managerinnen und Manager, die solche Löcher überbrücken, häufiger Ideen einbringen und diese häufiger als wertvoll beurteilt werden. Auch Lohn, Beurteilungen und Beförderungen fallen bei ihnen besser aus (S. 349). Burt erhebt die Netzwerke direkt über eine Befragung (S. 360). Gemessen wird die Vermittlerposition mit dem Network Constraint, einem Mass, das die Grösse, Dichte und Hierarchie eines persönlichen Netzwerks berücksichtigt (S. 362). Je tiefer der Wert, desto mehr strukturelle Löcher überbrückt eine Person. Für die Digital Humanities ist das interessant, weil sich damit auch in historischen Netzwerken Personen finden lassen, die zwischen verschiedenen sozialen Gruppen vermitteln. Burt selbst verweist dafür auf Padgett und Ansell und ihre Studie zu den Medici (S. 353). Ob diese Personen ihre Position auch zu ihrem Vorteil nutzen konnten, zeigt die Netzwerkstruktur allein aber nicht.",
+  "verbindungen": [
+   {
+    "ziel": "10.1016/0378-8733(78)90021-7",
+    "text": "Freemans Betweenness ist das Mass für genau diese Maklerposition."
+   },
+   {
+    "ziel": "10.1086/230190",
+    "text": "Padgett und Ansell deuten den Aufstieg der Medici als Maklerposition."
+   },
+   {
+    "ziel": "10.1093/hwj/dby033",
+    "text": "Ahnert und Ahnert (2019) greifen ausdrücklich auf Burts strukturelle Löcher zurück."
+   }
+  ]
+ },
+ "10.1177/0735275113501998": {
+  "typ": "kritik",
+  "session": 4,
+  "kommentar": "Erikson (2013) argumentiert, dass in der Netzwerkanalyse zwei unterschiedliche theoretische Ansätze vermischt werden: der Formalismus und der Relationalismus (S. 219–220). Während der Formalismus versucht, Beziehungsmuster zu identifizieren, die unabhängig vom Inhalt der Beziehungen und ihrem historischen und kulturellen Kontext untersucht werden können (S. 224–226), geht der Relationalismus davon aus, dass Beziehungen erst durch die Bedeutungen entstehen, die die Beteiligten ihren Interaktionen geben (S. 227). Netzwerkstrukturen lassen sich deshalb nicht unabhängig von ihrem Kontext erklären (S. 229–230). Diese Unterscheidung bildet die Scharnierstelle zwischen Soziologie und Digital Humanities. Während Formalisten historische Kontexte eher meiden, wenden sich Relationalisten gerade ihnen zu (S. 230).",
+  "verbindungen": [
+   {
+    "ziel": "networktheoryplotanalysis",
+    "text": "Moretti wählt bewusst die formale Sicht und reduziert eine Handlung auf Figuren und Kanten."
+   },
+   {
+    "ziel": "humanitiesapproachestographicaldisplay",
+    "text": "Drucker formuliert die relationale Gegenposition aus geisteswissenschaftlicher Sicht."
+   },
+   {
+    "ziel": "10.1017/9781108866804",
+    "text": "Ahnert et al. halten fest, dass Netzwerke immer auch Metaphern sind."
+   }
+  ]
+ },
+ "10.1016/0378-8733(78)90021-7": {
+  "typ": "methode",
+  "session": 8,
+  "kommentar": "Freeman beschäftigt sich mit der Frage, was eine zentrale Position innerhalb eines Netzwerks ausmacht. Das Konzept der Zentralität wurde ursprünglich entwickelt, um die Kommunikation in kleinen Gruppen zu untersuchen (S. 215). Ausgehend von einem sternförmigen Netzwerk unterscheidet Freeman drei Formen der Zentralität (S. 218–219). Degree Centrality misst die Anzahl direkter Kontakte und damit das Potenzial zur aktiven Kommunikation (S. 219–221). Betweenness Centrality misst, in welchem Ausmass eine Person auf den kürzesten Wegen zwischen anderen liegt und dadurch deren Kommunikation kontrollieren könnte (S. 221–224). Closeness Centrality misst die Nähe zu allen anderen Personen im Netzwerk und damit die Unabhängigkeit von Vermittlern (S. 224–226). Alle drei Masse beschreiben somit Kommunikation. Während bei historischen Briefnetzwerken dieser Bezug naheliegt, muss bei Heirats- oder Geschäftsnetzwerken zunächst geklärt werden, was eine zentrale Position überhaupt bedeutet.",
+  "verbindungen": [
+   {
+    "ziel": "10.1609/icwsm.v3i1.13937",
+    "text": "Gephi berechnet diese Masse per Klick."
+   },
+   {
+    "ziel": "10.1353/elh.2015.0000",
+    "text": "Ahnert und Ahnert wenden die Masse auf Briefe an, also auf echten Nachrichtenfluss."
+   },
+   {
+    "ziel": "networktheoryplotanalysis",
+    "text": "Moretti wendet sie auf die Figuren in Hamlet an."
+   },
+   {
+    "ziel": "demystifyingnetworkspartsiii",
+    "text": "Weingart warnt, dass Zentralität oft nur zeigt, wie die Daten gesammelt wurden."
+   }
+  ]
+ },
+ "10.1088/1742-5468/2008/10/p10008": {
+  "typ": "methode",
+  "session": 8,
+  "kommentar": "Blondel et al. entwickeln ein Verfahren zur Identifikation von Gruppen innerhalb grosser Netzwerke. Grundlage ihres Louvain-Algorithmus ist die Modularität, welche die Dichte der Verbindungen innerhalb von Gruppen mit einer zufälligen Verteilung der Verbindungen vergleicht (S. 2). Der Algorithmus verschiebt einzelne Knoten zwischen Gruppen, bis sich die Modularität nicht mehr verbessern lässt, und fasst die gefundenen Gruppen dann zu neuen Knoten zusammen (S. 3–5). Die Autoren wenden das Verfahren unter anderem auf ein belgisches Mobilfunknetz mit 2,6 Millionen Kundinnen und Kunden an. Die gefundenen Gruppen weisen eine hohe sprachliche Homogenität auf (S. 8–9). Das Ergebnis hängt allerdings davon ab, in welcher Reihenfolge die Knoten abgearbeitet werden, auch wenn die Autoren diesen Einfluss als gering einschätzen (S. 4). Gephi verwendet dasselbe Verfahren (Session 8). Ob die so gefundenen Gruppen tatsächlich bestehende soziale Gruppen abbilden oder lediglich das Ergebnis des Verfahrens sind, bleibt aber fraglich. (Seitenangaben nach dem Preprint)",
+  "verbindungen": [
+   {
+    "ziel": "10.1609/icwsm.v3i1.13937",
+    "text": "Gephi macht das Verfahren ohne Programmierkenntnisse zugänglich."
+   },
+   {
+    "ziel": "humanitiesapproachestographicaldisplay",
+    "text": "Drucker kritisiert, dass solche Ergebnisse als Bild wie eine Tatsache aussehen."
+   }
+  ]
+ },
+ "10.1016/j.socnet.2009.02.004": {
+  "typ": "methode",
+  "session": 11,
+  "kommentar": "In diesem Paper wird ein stochastisches akteursbasiertes Modell vorgestellt, welches ermöglicht, Veränderungen von Netzwerken über die Zeit zu untersuchen. Snijders et al. (2010) gehen dabei davon aus, dass die Akteure ihre eigenen Beziehungen unter Berücksichtigung der bestehenden Netzwerkstruktur und individueller Merkmale verändern (S. 44–46). Um dieses Modell zu rechnen, ist es Voraussetzung, mindestens zwei, besser mehrere Beobachtungen desselben Netzwerks zu haben (S. 45). Damit greifen die Autoren auch das von McPherson et al. beschriebene Problem auf, ob sich Freunde durch gegenseitigen Einfluss ähnlich werden oder sich bereits wegen ihrer Ähnlichkeit auswählen. Am Beispiel einer Schulklasse finden sie Hinweise darauf, dass Jugendliche Freunde wählen, die ihnen ähnlich sind, sich aber auch gegenseitig aneinander angleichen (S. 56–57). Für die historische Netzwerkanalyse ist die Anwendung solcher Modelle allerdings mit Schwierigkeiten verbunden, da hierfür dieselben Beziehungen zu mehreren Zeitpunkten möglichst vollständig erfasst werden müssten.",
+  "verbindungen": [
+   {
+    "ziel": "10.2307/1519749",
+    "text": "Mouw zeigt, warum diese Trennung nötig ist."
+   },
+   {
+    "ziel": "10.1126/science.abl4476",
+    "text": "Rajkumar et al. lösen dasselbe Problem mit einem Experiment."
+   }
+  ]
+ },
+ "10.1609/icwsm.v3i1.13937": {
+  "typ": "methode",
+  "session": 8,
+  "kommentar": "In ihrem zweiseitigen Paper stellen Bastian et al. Gephi als Software zur Analyse und Visualisierung von Netzwerken vor. Ziel ist es, die Netzwerkvisualisierung auch Laien zugänglich zu machen. Als Vorbild für die Benutzeroberfläche dienen dabei Bildbearbeitungsprogramme wie Photoshop (S. 361). Beim Layout Force Atlas lässt sich die Anordnung der Knoten über Parameter wie Schwerkraft und Abstossung verändern. Auch die Grösse und Farbe der Knoten können individuell angepasst werden (S. 361–362). Gephi erleichtert damit den Einsatz der Netzwerkanalyse in den Geisteswissenschaften. Dieselben Netzwerkdaten können so aber ganz unterschiedlich dargestellt werden. Die Autoren sprechen selbst vom Export einer «map» (S. 361). Wie eine Karte lässt sich ein Netzwerkbild aber nicht lesen (Session 8). Wie nahe zwei Knoten beieinanderliegen, hängt nicht nur von der Netzwerkstruktur, sondern auch vom gewählten Layout und dessen Einstellungen ab. Die räumliche Nähe zweier Knoten sollte daher nicht ohne Weiteres als soziale Nähe interpretiert werden.",
+  "verbindungen": [
+   {
+    "ziel": "demystifyingnetworkspartsiii",
+    "text": "Weingart erklärt das Werkzeug für Geisteswissenschaftlerinnen und Geisteswissenschaftler und warnt zugleich davor."
+   },
+   {
+    "ziel": "humanitiesapproachestographicaldisplay",
+    "text": "Drucker fragt grundsätzlich, ob solche Darstellungen zu geisteswissenschaftlicher Interpretation passen."
+   }
+  ]
+ },
+ "10.1086/230190": {
+  "typ": "empirie",
+  "session": 8,
+  "kommentar": "Padgett und Ansell untersuchen, wie die Medici im Florenz des frühen 15. Jahrhunderts an die Macht gelangten. Entscheidend dabei war ihre Position innerhalb des Netzwerks, die sie dazu befähigte, Lücken im Netzwerk zu überbrücken (S. 1259). Die Handlungen des Familienoberhaupts Cosimo de’ Medici waren für verschiedene Gruppen gleichzeitig unterschiedlich interpretierbar, wodurch er sich seinen Handlungsspielraum bewahren konnte. Die Autoren bezeichnen diese Form der Machtausübung als «robust action» (S. 1262–1264). Die Daten für die Netzwerkanalyse bestehen aus neun verschiedenen Arten von Beziehungen zwischen 92 Familien, welche die Autoren aus einer historischen Studie von Dale Kent rekonstruierten (S. 1265–1268). Heiraten gelten dabei als Beziehungen zwischen Familien und nicht zwischen einzelnen Personen, da sie von den Familienoberhäuptern arrangiert wurden (S. 1265). Gerade dieses Beispiel verdeutlicht, dass historische Netzwerkdaten nicht unmittelbar aus den Quellen hervorgehen, sondern das Ergebnis historischer Interpretationen und anschliessender Kodierungsentscheidungen sind.",
+  "verbindungen": [
+   {
+    "ziel": "10.1353/elh.2015.0000",
+    "text": "Ahnert und Ahnert gehen denselben Weg von der anderen Seite, aus der Literaturwissenschaft."
+   },
+   {
+    "ziel": "demystifyingnetworkspartsiii",
+    "text": "Weingart macht die Kodierentscheidungen zum Thema."
+   }
+  ]
+ },
+ "networktheoryplotanalysis": {
+  "typ": "empirie",
+  "session": 8,
+  "kommentar": "Moretti nutzt die Netzwerkanalyse, um die Struktur literarischer Handlungen zu untersuchen. Figuren fungieren als Knoten, die verbunden werden, sobald sie miteinander sprechen. Da die Verbindungen weder gewichtet noch gerichtet sind, zählt ein kurzer Wortwechsel gleich viel wie ein längeres Gespräch (S. 3). Moretti vergleicht das Netzwerkmodell dabei mit einem Röntgenbild, das Strukturen sichtbar macht, die bei der Lektüre oft verborgen bleiben (S. 4). Am Beispiel von Hamlet zeigt er, dass das Netzwerk beinahe in zwei Hälften zerfällt, wenn die Hauptfigur entfernt wird. Bei der ebenfalls sehr zentralen Figur Claudius hat die Entfernung hingegen kaum Auswirkungen auf den Zusammenhalt des Netzwerks (S. 5–6). Damit wird deutlich, dass die Zentralität einer Figur und ihre Bedeutung für die Stabilität des Netzwerks nicht zwingend übereinstimmen.",
+  "verbindungen": [
+   {
+    "ziel": "humanitiesapproachestographicaldisplay",
+    "text": "Drucker liefert die Kritik an dieser Art von Visualisierung."
+   },
+   {
+    "ziel": "demystifyingnetworkspartsiii",
+    "text": "Weingart warnt davor, Methoden zu übernehmen, ohne ihre Annahmen mitzudenken."
+   }
+  ]
+ },
+ "demystifyingnetworkspartsiii": {
+  "typ": "methode",
+  "session": 8,
+  "kommentar": "Die in Session 8 behandelte Kurslektüre beschäftigt sich damit, inwiefern sich Methoden der Netzwerkanalyse auf die Geisteswissenschaften übertragen lassen. Weingart warnt davor, dass bei der Übernahme von Methoden aus anderen Disziplinen deren theoretische Voraussetzungen häufig ausser Acht gelassen werden. Viele Algorithmen sind für Netzwerke mit nur einer Art von Knoten entwickelt worden. Die Geisteswissenschaften untersuchen jedoch häufig Netzwerke, die beispielsweise Personen, Bücher und Institutionen miteinander verbinden. So ist etwa die Zentralität in Gephi auf einmodale Netzwerke ausgelegt (Teil I). Am Beispiel von Briefsammlungen in Oxford zeigt Weingart, dass die berechnete Zentralität von Gelehrten auch auf die Auswahlentscheidungen der Bibliotheken zurückzuführen sein kann (Teil II). Wie aussagekräftig eine Netzwerkanalyse ist, hängt also von den verwendeten Methoden und von der Entstehung der Daten ab.",
+  "verbindungen": [
+   {
+    "ziel": "10.1017/9781108866804",
+    "text": "Weingart ist Mitautor von The Network Turn, das das Argument zu einem Buch ausbaut."
+   },
+   {
+    "ziel": "10.1353/elh.2015.0000",
+    "text": "Ahnert und Ahnert zeigen, wie man mit verzerrten Briefsammlungen sorgfältig umgeht."
+   }
+  ]
+ },
+ "humanitiesapproachestographicaldisplay": {
+  "typ": "kritik",
+  "session": 10,
+  "kommentar": "Drucker (2011) kritisiert, dass die Digital Humanities mit den Darstellungsmethoden der Natur- und Sozialwissenschaften bestimmte Annahmen über die Entstehung von Wissen übernommen haben. Visualisierungen können so den Eindruck erwecken, dass Wissen objektiv ist. Drucker bezeichnet solche Werkzeuge deshalb als «intellektuelles Trojanisches Pferd» (S. 1) und schlägt vor, Daten vielmehr als «capta» zu verstehen, als etwas, das nicht einfach gegeben ist, sondern durch Auswahl und Interpretation entsteht (S. 2–3). Entsprechend fordert sie Darstellungsformen, die Mehrdeutigkeit und Unsicherheit der zugrunde liegenden Informationen sichtbar machen (S. 3–6). Obwohl Drucker sich nicht ausdrücklich auf die Netzwerkanalyse bezieht, lässt sich ihr Argument auch darauf übertragen, da bereits die Entscheidung, was als Knoten und als Kante erfasst wird, auf einer Interpretation beruht, die oftmals nicht mehr ersichtlich ist. (Seitenangaben nach dem PDF)",
+  "verbindungen": [
+   {
+    "ziel": "10.1080/1369118x.2012.678878",
+    "text": "boyd und Crawford richten eine ähnliche Kritik an die Big-Data-Forschung der Sozialwissenschaften."
+   }
+  ]
+ },
+ "10.1353/elh.2015.0000": {
+  "typ": "empirie",
+  "session": 8,
+  "kommentar": "Ruth und Sebastian Ahnert (2015) rekonstruieren anhand von 289 Briefen das Netzwerk der protestantischen Gemeinschaft unter Maria I. Erfasst wurden dabei nicht nur Beziehungen zwischen Absendern und Empfängern, sondern auch weitere in den Briefen erwähnte Kontakte (S. 8, 12). Daraus ergibt sich ein Netzwerk mit 377 Knoten und 795 Kanten (S. 5). Mithilfe der Betweenness und der Eigenvektor-Zentralität identifizieren die Autoren Personen, die trotz geringer eigener Korrespondenz eine wichtige Rolle innerhalb des Netzwerks einnahmen. Dazu zählen insbesondere Briefträger und Frauen, welche die inhaftierten Protestanten finanziell unterstützten (S. 12–17). Verzerrungen benennen die Autoren offen: Die Sammler der Briefe bewahrten vor allem diejenigen von Märtyrern, was deren Gewicht im Netzwerk übertreibt (S. 5–6). Die Studie zeigt damit, wie durch die Kombination von historischer Quellenarbeit und formaler Netzwerkanalyse die Bedeutung von Personen sichtbar gemacht werden kann, die in der bisherigen Geschichtsschreibung vergleichsweise wenig Beachtung fanden.",
+  "verbindungen": [
+   {
+    "ziel": "10.1017/9781108866804",
+    "text": "Ahnert et al. verallgemeinern diese Arbeit zu einem Programm für die Geisteswissenschaften."
+   },
+   {
+    "ziel": "demystifyingnetworkspartsiii",
+    "text": "Weingart erklärt, warum Briefsammlungen die Zentralität verzerren können."
+   },
+   {
+    "ziel": "10.1093/hwj/dby033",
+    "text": "Ahnert und Ahnert übertragen die Methode später auf ein ganzes Staatsarchiv."
+   }
+  ]
+ },
+ "10.1017/9781108866804": {
+  "typ": "theorie",
+  "session": 8,
+  "kommentar": "Ahnert et al. (2020) verstehen die Netzwerkanalyse als interdisziplinäre Praxis mit Elementen von Natur-, Geistes- und Sozialwissenschaften, Informatik und Design (S. 4). Während Netzwerke in der Netzwerkforschung (network science) als formalisierte Abstraktion dienen, werden sie in den Geisteswissenschaften eher als Metapher verwendet (S. 13–14). Am Beispiel des Small-World-Phänomens zeigen die Autoren, wie sich ein Begriff zwischen Literatur, Mathematik, Sozialpsychologie, Soziologie, Kunst und Physik entwickelt hat (S. 18–21). Sie plädieren dafür, geisteswissenschaftliche Perspektiven in die Netzwerkforschung einzubringen. Diese sind insbesondere für die kritische Auseinandersetzung mit der Nutzung von Netzwerkdaten durch Unternehmen und Regierungen relevant (S. 7–8). Damit leitet das Buch zur Untersuchung von Plattformdaten in Block 4 über.",
+  "verbindungen": [
+   {
+    "ziel": "10.1093/hwj/dby033",
+    "text": "Ahnert und Ahnert führen die Überwachungsfrage an einem historischen Beispiel vor."
+   },
+   {
+    "ziel": "10.1016/j.socnet.2008.07.002",
+    "text": "Lewis et al. sind ein Beispiel für solche Plattformdaten in der Soziologie."
+   },
+   {
+    "ziel": "10.1038/s41586-022-04996-4",
+    "text": "Chetty et al. arbeiten mit den Daten eines Konzerns."
+   }
+  ]
+ },
+ "10.2307/1519749": {
+  "typ": "kritik",
+  "session": 8,
+  "kommentar": "Mouw (2003) untersucht, ob soziale Kontakte einen Einfluss auf den beruflichen Erfolg haben. Obwohl in den USA 40 bis 50 Prozent der Stellen über persönliche Kontakte gefunden werden, ist über deren kausale Wirkung wenig bekannt (S. 868). Anhand von vier Datensätzen prüft er, ob Personen mit höherem Sozialkapital häufiger über persönliche Kontakte eine Stelle finden (S. 868, 872–873). Die Ergebnisse zeigen, dass ein grosser Teil der bisher gemessenen Effekte auf Ähnlichkeit beruht und nicht auf die Wirkung der Freunde an sich (S. 868). Mouw stützt sich dabei auf das von McPherson et al. beschriebene Prinzip der Homophilie (S. 872). Aus der Position innerhalb eines Netzwerks lässt sich also nicht ohne Weiteres auf eine kausale Wirkung schliessen (Session 8). Gerade bei historischen Netzwerken fehlen meist die Daten, um solche Zusammenhänge empirisch zu überprüfen.",
+  "verbindungen": [
+   {
+    "ziel": "10.1126/science.abl4476",
+    "text": "Rajkumar et al. antworten fast zwanzig Jahre später mit einem Experiment."
+   }
+  ]
+ },
+ "10.1016/j.socnet.2008.07.002": {
+  "typ": "empirie",
+  "session": 14,
+  "kommentar": "Lewis et al. (2008) erhoben im März 2006 die Facebook-Profildaten eines Jahrgangs von 1640 Studierenden, welche mit den offiziellen Wohnheimdaten der Hochschule verknüpft wurden (S. 331). Es war der erste Datensatz dieser Art, der veröffentlicht worden ist (S. 330). Die Autoren stellen Beziehungen ausdrücklich über Kategorien (S. 330). Sie unterscheiden zwischen Facebook-Freundschaften, Fotomarkierungen und Wohnbeziehungen und knüpfen dabei an Granovetters Unterscheidung zwischen starken und schwachen Beziehungen an (S. 332–333). Da die Plattform aber selbst festlegt, was als Beziehung gilt, stellt sich die Frage, welche Bedeutung eine auf Facebook erfasste Freundschaft tatsächlich hat. Für die weitere Bibliografie ist der Beitrag vor allem wegen der Fragen zu Anonymisierung und Datenschutz relevant, die die Veröffentlichung solcher Netzwerkdaten aufwirft.",
+  "verbindungen": [
+   {
+    "ziel": "10.1007/s10676-010-9227-5",
+    "text": "Zimmer zeigt, warum die Anonymisierung nicht hielt."
+   },
+   {
+    "ziel": "10.1080/1369118x.2012.678878",
+    "text": "boyd und Crawford beginnen ihre Provokation zur Ethik mit genau diesem Projekt."
+   }
+  ]
+ },
+ "10.1007/s10676-010-9227-5": {
+  "typ": "kritik",
+  "session": 14,
+  "kommentar": "Zimmer (2010) untersucht den von Lewis et al. veröffentlichten Facebook-Datensatz und zeigt, dass die anonymisierte Hochschule bereits wenige Tage nach der Veröffentlichung als Harvard College identifiziert werden konnte (S. 316–317). Zudem hätten einzelne Studierende mit seltenen Merkmalen identifiziert werden können (S. 319). Die Forschenden hatten teilweise sogar Zugang zu Informationen, die nur für Angehörige von Harvard bestimmt waren, ohne die Einwilligung der Studierenden eingeholt zu haben (S. 318, 322), und dies, obwohl das Projekt von der zuständigen Ethikkommission genehmigt worden war (S. 320). Zimmer verdeutlicht damit, dass die Zugänglichkeit von Daten nicht gleichbedeutend mit der Zustimmung zu deren wissenschaftlicher Nutzung ist (S. 321–323). Dies gilt auch für die Digital Humanities, beispielsweise bei der Digitalisierung und Veröffentlichung persönlicher Briefe oder historischer Akten (Session 14).",
+  "verbindungen": [
+   {
+    "ziel": "10.1080/1369118x.2012.678878",
+    "text": "boyd und Crawford verallgemeinern die Kritik."
+   }
+  ]
+ },
+ "10.1080/1369118x.2012.678878": {
+  "typ": "kritik",
+  "session": 13,
+  "kommentar": "boyd und Crawford (2012) stellen sechs kritische Thesen zum Umgang mit Big Data auf. Sie argumentieren, dass quantitative Daten nicht zwangsläufig objektiv sind und grössere Datensätze nicht zwangsweise bessere Erkenntnisse ermöglichen (S. 667–668). Für diese Bibliografie ist insbesondere die vierte These relevant: Die auf sozialen Plattformen erfassten Beziehungen sind nicht mit den Soziogrammen und Verwandtschaftsnetzen gleichzusetzen, die Soziologie und Ethnologie seit den 1930er-Jahren untersuchen (S. 670). Mit Bezug auf Granovetter verdeutlichen sie, dass die Häufigkeit eines Kontakts allein wenig über die Bedeutung einer Beziehung aussagt (S. 670–671). Damit treffen sie genau die Messung, die schon Granovetter verwendet hat. In ihrer fünften These greifen sie zudem den Datensatz von Lewis et al. und die daran geäusserte Kritik von Zimmer auf: Die öffentliche Zugänglichkeit von Daten rechtfertigt nicht deren wissenschaftliche Nutzung (S. 671–673). Die erkenntnistheoretische Kritik Druckers zur Entstehung und Interpretation von Daten ist somit auch auf die sozialwissenschaftliche Forschung mit Big Data anwendbar (Session 13).",
+  "verbindungen": [
+   {
+    "ziel": "10.1038/s41586-022-04996-4",
+    "text": "Chetty et al. sind ein Beispiel für privilegierten Datenzugang."
+   },
+   {
+    "ziel": "10.1126/science.abl4476",
+    "text": "Rajkumar et al. ebenfalls."
+   }
+  ]
+ },
+ "10.1038/s41586-022-04996-4": {
+  "typ": "empirie",
+  "session": 3,
+  "kommentar": "Chetty et al. (2022) messen Sozialkapital anhand von 21 Milliarden Facebook-Freundschaften von 72,2 Millionen Nutzerinnen und Nutzern zwischen 25 und 44 Jahren (S. 108). Sie unterscheiden drei Formen von Sozialkapital: Beziehungen zwischen Personen mit unterschiedlichem sozioökonomischem Status, den Zusammenhalt eines Netzwerks und zivilgesellschaftliches Engagement (S. 108). Der Zusammenhalt entspricht dabei Colemans Geschlossenheit. Insbesondere Beziehungen zu Personen mit höherem Status hängen mit intergenerationaler Einkommensmobilität zusammen, während die Geschlossenheit von Netzwerken kaum damit zusammenhängt (S. 113). Den sozioökonomischen Status schätzen sie mit einem Machine-Learning-Verfahren aus verschiedenen Merkmalen (S. 109). Im Gegensatz zu Lewis et al. werden aus Datenschutzgründen nur aggregierte Daten veröffentlicht (S. 108). Dieser eingeschränkte Zugang zu Plattformdaten ist aber im Sinne von boyd und Crawford für die wissenschaftliche Reproduzierbarkeit problematisch (boyd und Crawford 2012, S. 674).",
+  "verbindungen": [
+   {
+    "ziel": "10.1080/1369118x.2012.678878",
+    "text": "boyd und Crawford fragen, was es heisst, wenn nur wenige solche Daten haben."
+   }
+  ]
+ },
+ "10.1126/science.abl4476": {
+  "typ": "empirie",
+  "session": 11,
+  "kommentar": "Rajkumar et al. (2022) untersuchen anhand randomisierter Experimente mit über 20 Millionen LinkedIn-Mitgliedern den kausalen Effekt schwacher Beziehungen auf die berufliche Mobilität. Durch die Veränderung des Empfehlungsalgorithmus «People You May Know» wurden den Mitgliedern vermehrt schwache oder starke Kontakte vorgeschlagen (S. 1304). Die Stärke einer Beziehung messen sie anhand gemeinsamer Kontakte sowie der Intensität der Interaktion. Je nach Operationalisierung erweisen sich mittelstarke oder besonders schwache Beziehungen als am vorteilhaftesten (S. 1307–1309). Bei der Interaktionsintensität kehrt das Experiment die Ergebnisse korrelativer Analysen sogar um (S. 1308). Die Autoren liefern damit kausale Belege für Granovetters Theorie und greifen das von Mouw beschriebene Kausalitätsproblem auf. Damit schliesst sich der Kreis dieser Bibliografie: Der Algorithmus erfasst nicht nur soziale Beziehungen, sondern beeinflusst auch deren Entstehung (Session 11). Obwohl die Studie von einer Ethikkommission genehmigt wurde (S. 1310), bleibt im Artikel offen, inwiefern die Mitglieder in die Experimente eingewilligt hatten.",
+  "verbindungen": [
+   {
+    "ziel": "10.1007/s10676-010-9227-5",
+    "text": "Zimmer formuliert die Einwilligungsfrage, die sich hier wieder stellt."
+   }
+  ]
+ },
+ "10.25365/oezg-2012-23-1-2": {
+  "typ": "methode",
+  "session": 8,
+  "kommentar": "Lemercier (2012) beginnt mit einer Meldung in Nature, wonach mittelalterliche Dokumente einer «Facebook-Behandlung» unterzogen worden seien, und fragt, ob das Netzwerk damit rekonstruiert oder erst geschaffen wurde (S. 16–17). Sie kritisiert die Anwendung der Netzwerkanalyse ohne Kenntnis ihrer soziologischen und anthropologischen Grundlagen und warnt Historikerinnen und Historiker davor, zu blossen Datenlieferanten für andere Disziplinen zu werden (S. 17–18). Die meisten Indikatoren der Netzwerkanalyse lassen sich auf historische Quellen anwenden, da sie nicht an eine bestimmte Gesellschaftstheorie gebunden sind (S. 20, 23–24). Voraussetzung für die Anwendung sollte aber sein, dass genau definiert wird, welche Akteure und welche Arten von Beziehungen über welchen Zeitraum untersucht werden (S. 26–29). Ziel der Netzwerkanalyse ist es, bestimmte Beziehungsmuster, deren Entstehung und deren Folgen zu verstehen und nicht die soziale Wirklichkeit möglichst vollständig abzubilden (S. 21, 26). Die formale Netzwerkanalyse ersetzt somit nicht die qualitative Arbeit mit den Quellen, sondern ermöglicht es, auf deren Grundlage neue Fragestellungen zu untersuchen (S. 20, 28).",
+  "verbindungen": [
+   {
+    "ziel": "10.1353/elh.2015.0000",
+    "text": "Ahnert und Ahnert zeigen eine solche formale Analyse an Briefen."
+   },
+   {
+    "ziel": "demystifyingnetworkspartsiii",
+    "text": "Weingart setzt dieselbe Vermittlung für die Digital Humanities fort."
+   }
+  ]
+ },
+ "10.1093/hwj/dby033": {
+  "typ": "empirie",
+  "session": 3,
+  "kommentar": "Ahnert und Ahnert (2019) untersuchen anhand der Metadaten von 132’747 Briefen aus den Tudor State Papers (1509–1603) Kommunikationsverbindungen, ohne die Inhalte der Briefe zu analysieren (S. 27–29). Dadurch konnten sie auffällige Kommunikationsmuster identifizieren, bekannte Spione und Doppelagenten aufspüren und weitere Verdächtige vorhersagen (S. 36–45). Dabei greifen sie ausdrücklich auf Burts Konzept der strukturellen Löcher zurück (S. 34–35) und nutzen Zentralitätsmasse wie die Betweenness (S. 33). Zugleich warnen die Autoren vor der Nutzung von Metadaten durch Staaten und private Unternehmen, etwa am Beispiel von Facebook und Cambridge Analytica (S. 28, 47–49). Der Beitrag verdeutlicht somit, welche Rückschlüsse allein aus Metadaten gezogen werden können (Session 3), und leitet zur kritischen Auseinandersetzung mit Plattformdaten in Block 4 über.",
+  "verbindungen": [
+   {
+    "ziel": "10.1007/s10676-010-9227-5",
+    "text": "Zimmer stellt dieselbe Frage für heutige Plattformdaten."
+   },
+   {
+    "ziel": "10.1016/j.socnet.2008.07.002",
+    "text": "Lewis et al. zeigen, wie viel Netzwerk-Metadaten über Lebende preisgeben."
+   }
+  ]
+ }
+}

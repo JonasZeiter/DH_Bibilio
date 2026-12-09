@@ -1,0 +1,202 @@
+[
+	{
+		"id": "http://zotero.org/users/15363564/items/E58NKGLA",
+		"type": "article-journal",
+		"container-title": "American Journal of Sociology",
+		"DOI": "10.1086/225469",
+		"ISSN": "0002-9602, 1537-5390",
+		"issue": "6",
+		"journalAbbreviation": "American Journal of Sociology",
+		"language": "en",
+		"page": "1360-1380",
+		"source": "DOI.org (Crossref)",
+		"title": "The Strength of Weak Ties",
+		"URL": "https://www.journals.uchicago.edu/doi/10.1086/225469",
+		"volume": "78",
+		"author": [
+			{
+				"family": "Granovetter",
+				"given": "Mark S."
+			}
+		],
+		"accessed": {
+			"date-parts": [
+				[
+					"2026",
+					11,
+					14
+				]
+			]
+		},
+		"issued": {
+			"date-parts": [
+				[
+					"1973",
+					5
+				]
+			]
+		}
+	},
+	{
+		"id": "http://zotero.org/users/15363564/items/772AY9A8",
+		"type": "article-journal",
+		"container-title": "American Journal of Sociology",
+		"DOI": "10.1086/228943",
+		"ISSN": "0002-9602, 1537-5390",
+		"journalAbbreviation": "American Journal of Sociology",
+		"language": "en",
+		"page": "S95-S120",
+		"source": "DOI.org (Crossref)",
+		"title": "Social Capital in the Creation of Human Capital",
+		"URL": "https://www.journals.uchicago.edu/doi/10.1086/228943",
+		"volume": "94",
+		"author": [
+			{
+				"family": "Coleman",
+				"given": "James S."
+			}
+		],
+		"accessed": {
+			"date-parts": [
+				[
+					"2026",
+					11,
+					14
+				]
+			]
+		},
+		"issued": {
+			"date-parts": [
+				[
+					"1988",
+					1
+				]
+			]
+		}
+	},
+	{
+		"id": "http://zotero.org/users/15363564/items/4K2HGZSZ",
+		"type": "article-journal",
+		"abstract": "Similarity breeds connection. This principle—the homophily principle—structures network ties of every type, including marriage, friendship, work, advice, support, information transfer, exchange, comembership, and other types of relationship. The result is that people's personal networks are homogeneous with regard to many sociodemographic, behavioral, and intrapersonal characteristics. Homophily limits people's social worlds in a way that has powerful implications for the information they receive, the attitudes they form, and the interactions they experience. Homophily in race and ethnicity creates the strongest divides in our personal environments, with age, religion, education, occupation, and gender following in roughly that order. Geographic propinquity, families, organizations, and isomorphic positions in social systems all create contexts in which homophilous relations form. Ties between nonsimilar individuals also dissolve at a higher rate, which sets the stage for the formation of niches (localized positions) within social space. We argue for more research on: (a) the basic ecological processes that link organizations, associations, cultural communities, social movements, and many other social forms; (b) the impact of multiplex ties on the patterns of homophily; and (c) the dynamics of network change over time through which networks and other social entities co-evolve.",
+		"container-title": "Annual Review of Sociology",
+		"DOI": "10.1146/annurev.soc.27.1.415",
+		"ISSN": "0360-0572, 1545-2115",
+		"issue": "1",
+		"journalAbbreviation": "Annu. Rev. Sociol.",
+		"language": "en",
+		"page": "415-444",
+		"source": "DOI.org (Crossref)",
+		"title": "Birds of a Feather: Homophily in Social Networks",
+		"title-short": "Birds of a Feather",
+		"URL": "https://www.annualreviews.org/doi/10.1146/annurev.soc.27.1.415",
+		"volume": "27",
+		"author": [
+			{
+				"family": "McPherson",
+				"given": "Miller"
+			},
+			{
+				"family": "Smith-Lovin",
+				"given": "Lynn"
+			},
+			{
+				"family": "Cook",
+				"given": "James M"
+			}
+		],
+		"accessed": {
+			"date-parts": [
+				[
+					"2026",
+					11,
+					14
+				]
+			]
+		},
+		"issued": {
+			"date-parts": [
+				[
+					"2001",
+					8
+				]
+			]
+		}
+	},
+	{
+		"id": "http://zotero.org/users/15363564/items/9XYZ2QIW",
+		"type": "article-journal",
+		"container-title": "American Journal of Sociology",
+		"DOI": "10.1086/421787",
+		"ISSN": "0002-9602, 1537-5390",
+		"issue": "2",
+		"journalAbbreviation": "American Journal of Sociology",
+		"language": "en",
+		"page": "349-399",
+		"source": "DOI.org (Crossref)",
+		"title": "Structural Holes and Good Ideas",
+		"URL": "http://www.journals.uchicago.edu/doi/10.1086/421787",
+		"volume": "110",
+		"author": [
+			{
+				"family": "Burt",
+				"given": "Ronald S."
+			}
+		],
+		"accessed": {
+			"date-parts": [
+				[
+					"2026",
+					11,
+					14
+				]
+			]
+		},
+		"issued": {
+			"date-parts": [
+				[
+					"2004",
+					9
+				]
+			]
+		}
+	},
+	{
+		"id": "http://zotero.org/users/15363564/items/ZE3QD7AM",
+		"type": "article-journal",
+		"abstract": "Social network research is widely considered atheoretical. In contrast, in this article I argue that network analysis often mixes two distinct theoretical frameworks, creating a logically inconsistent foundation. Relationalism rejects essentialism and a priori categories and insists upon the intersubjectivity of experience and meaning as well as the importance of the content of interactions and their historical setting. Formalism is based on a structuralist interpretation of the theoretical works of Georg Simmel. Simmel laid out a neo-Kantian program of identifying a priori categories of relational types and patterns that operate independently of cultural content or historical setting. Formalism and relationalism are internally consistent theoretical perspectives, but there are tensions between them. To pave the way for stronger middle-range theoretical development, I disaggregate the two approaches and highlight the contradictions that must be addressed or resolved for the construction of any general and inclusive theory.",
+		"container-title": "Sociological Theory",
+		"DOI": "10.1177/0735275113501998",
+		"ISSN": "0735-2751, 1467-9558",
+		"issue": "3",
+		"journalAbbreviation": "Sociological Theory",
+		"language": "en",
+		"page": "219-242",
+		"source": "DOI.org (Crossref)",
+		"title": "Formalist and Relationalist Theory in Social Network Analysis",
+		"URL": "https://journals.sagepub.com/doi/10.1177/0735275113501998",
+		"volume": "31",
+		"author": [
+			{
+				"family": "Erikson",
+				"given": "Emily"
+			}
+		],
+		"accessed": {
+			"date-parts": [
+				[
+					"2026",
+					11,
+					14
+				]
+			]
+		},
+		"issued": {
+			"date-parts": [
+				[
+					"2013",
+					9
+				]
+			]
+		}
+	}
+]
